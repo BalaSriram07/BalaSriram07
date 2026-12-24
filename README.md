@@ -26,7 +26,7 @@
 - 🔬 **𝗥𝗲𝘀𝗲𝗮𝗿𝗰𝗵 𝗙𝗼𝗰𝘂𝘀:** LLM Agents, RAG & Generative AI
 - 📧 **𝗥𝗲𝗮𝗰𝗵 𝗠𝗲 𝗔𝘁:** balasriram44@gmail.com
 
-🎯 **𝗗𝗥𝗘𝗔𝗠 𝗥𝗘𝗔𝗟𝗠𝗦:** NVIDIA · Google · Apple — on the path to becoming an AI Engineer. ⚡
+🎯 **𝗗𝗥𝗘𝗔𝗠 𝗥𝗘𝗔𝗟𝗠𝗦:⚡ **𝗢𝗽𝗲𝗻𝗔𝗜** · **𝗡𝗩𝗜𝗗𝗜𝗔** · **𝗚𝗼𝗼𝗴𝗹𝗲** · **𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁** · **𝗔𝗽𝗽𝗹𝗲** · **𝗠𝗲𝘁𝗮** · **𝗔𝗻𝘁𝗵𝗿𝗼𝗽𝗶𝗰** · **𝗗𝗲𝗲𝗽𝗠𝗶𝗻𝗱** · **𝗔𝗱𝗼𝗯𝗲** · **𝗔𝗺𝗮𝘇𝗼𝗻** 🚀
 
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=26&duration=2000&pause=600&color=F5C518&center=false&vCenter=true&random=false&width=567&lines=%E2%9A%94%EF%B8%8F+Greatest+Battles+%E2%80%94+Projects" alt="Greatest Battles" />
 
