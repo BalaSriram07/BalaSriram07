@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+  <defs>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0A84FF"/><stop offset="50%" stop-color="#FFF3B0"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8EEF6"/><stop offset="100%" stop-color="#54677D"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path id="storm" d="M0,35 H380 L422,10 L464,60 L506,35 H694 L736,10 L778,60 L820,35 H1200" fill="none" stroke="url(#bolt)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.65;1;0.8;1;0.65" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <g font-size="16" fill="#F5C518" opacity="0.8">
+    <text x="120" y="26">ᚦ</text><text x="300" y="56">ᚢ</text><text x="900" y="26">ᚱ</text><text x="1060" y="56">ᛊ</text>
+  </g>
+  <g>
+    <animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#storm"/></animateMotion>
+    <g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="2.6s" repeatCount="indefinite"/>
+      <rect x="-4" y="2" width="8" height="26" rx="3" fill="#6D4C2F"/>
+      <path d="M-20,-20 L20,-20 L15,4 L-15,4 Z" fill="url(#steel)" stroke="#33465E" stroke-width="2"/>
+      <polygon points="2,-16 -4,-6 0,-6 -2,0 5,-10 1,-10" fill="#FFF3B0"/></g>
+    <g fill="none" stroke="#BFE9FF" stroke-width="2" stroke-linecap="round">
+      <path d="M-32,-8 L-19,-2 L-28,7"><animate attributeName="opacity" values="0;1;0" dur="1.4s" repeatCount="indefinite"/></path>
+      <path d="M32,-10 L20,-3 L29,6"><animate attributeName="opacity" values="1;0;1" dur="1.7s" repeatCount="indefinite"/></path>
+    </g>
+  </g>
+</svg>
